@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+authors:
+  - name: "エビ"
+    alias: eb1g
+title: "github-badges"
+version: 1.0.0
+date-released: 2027-01-02
+repository-code: "https://github.com/eb1g/github-badges"
+license: MIT
